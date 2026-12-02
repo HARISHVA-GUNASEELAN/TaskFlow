@@ -1,0 +1,32 @@
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+*.jar
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# JVM crash reports
+hs_err_pid*
+replay_pid*
+
+# Environment files
+.env
